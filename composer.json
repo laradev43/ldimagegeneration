@@ -1,0 +1,27 @@
+{
+  "name": "prestashop/ldimagegeneration",
+  "description": "Image generation",
+  "autoload": {
+    "classmap": [
+      "ldimagegeneration.php"
+    ],
+    "psr-4": {
+      "PrestaShop\\Module\\Ldimagegeneration\\": "src/"
+    },
+    "type": "prestashop-module"
+  },
+  "license": "MIT",
+  "config": {
+    "preferred-install": "dist",
+    "optimize-autoloader": true,
+    "prepend-autoloader": false
+  },
+  "require-dev": {
+    "prestashop/php-dev-tools": "^4.2.1"
+  },
+  "require": {
+    "php": ">=5.6",
+    "prestashop/prestashop-accounts-installer": "^1.0.4",
+    "prestashop/module-lib-service-container": "^v2.0"
+  }
+}

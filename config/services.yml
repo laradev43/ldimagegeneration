@@ -1,0 +1,5 @@
+services:
+  prestashop.module.ldimagegeneration.generate:
+    class: PrestaShop\Module\Ldimagegeneration\Command\RegenerateProductThumbnailsCommand
+    tags:
+      - { name: 'console.command' }
